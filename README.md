@@ -1,6 +1,7 @@
 ### About Me 👋
 
 동국대학교 컴퓨터AI학부 2학년
+
 UMC 11기 Web
 
 
